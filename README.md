@@ -4,3 +4,4 @@ My name is Akhil Paulraj, and I am a second-year B.Tech Computer Science and Eng
 
 Skill: Learning Java and React.
 Interest: Full-stack web development.
+Goal: Become a skilled full-stack developer.
