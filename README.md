@@ -5,3 +5,7 @@ My name is Akhil Paulraj, and I am a second-year B.Tech Computer Science and Eng
 Skill: Learning Java and React.
 Interest: Full-stack web development.
 Goal: Become a skilled full-stack developer.
+
+## Projects
+
+- **FitLife – Online Fitness Management System:** A web application built using React and Supabase that provides fitness programs, trainer information, schedules and booking functionality.
